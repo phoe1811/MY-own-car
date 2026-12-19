@@ -12,3 +12,15 @@ S	Backward
 D	Right
 X	Stop 
 use these by typing in serial monitor like by sending w in serial monitor it will signal forward .
+
+
+
+
+Note for reviewer 
+I know I have not used Arduino in this project and still uploaded the code time and all but I tried really so that my Arduino works but it did not worked So I was having just one option to run it straightly with L298 and battery.
+I have tried to debug it you can see in lapse .
+
+
+Please update hours in Phantom dear it's just showing 6hr 35 mins I have worked more than it <img width="260" height="32" alt="image" src="https://github.com/user-attachments/assets/5714238a-9753-43e4-8f5d-454869ad786b" />
+<img width="709" height="450" alt="image" src="https://github.com/user-attachments/assets/60d7b8f3-f494-4f5d-9ff0-6995ee23376a" />
+
