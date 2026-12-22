@@ -1,6 +1,7 @@
 # MY FIRST DIY CAR
 
-<img width="1599" height="899" alt="MY FIRST DIY CAR build photo" src="https://github.com/user-attachments/assets/c3796c4b-f6dd-4814-a86a-58bc0481b489" />
+<img width="594" height="259" alt="image" src="https://github.com/user-attachments/assets/1ebdd0fd-9ae6-4f67-b284-7e9b800201c1" />
+
 
 # Overview
 
@@ -33,7 +34,7 @@ Send these keys in the Arduino Serial Monitor to control the car:
 I tried really hard to get the Arduino Uno working and debugged it across multiple sessions (you can see in the timelapses), but it didn't worked in time. As a result, I wired the car to run directly with the L298N motor driver and battery.
 
 
-<img width="709" height="450" alt="Additional build photo" src="https://github.com/user-attachments/assets/60d7b8f3-f494-4f5d-9ff0-6995ee23376a" />
+<img width="347" height="218" alt="image" src="https://github.com/user-attachments/assets/52427668-8e89-4783-92a1-9dbba2836569" />
 
 My future plans
 - Get the microcontroller/serial control fully working
