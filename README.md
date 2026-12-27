@@ -5,19 +5,24 @@
 
 # Overview
 
-This is my first-ever DIY car, built from scratch with every connection wired by me. My goal is to keep upgrading it across future versions—adding sensors and rebuilding the whole setup to improve it step by step.
+This is my first-ever DIY car,  with every connection wired by me. My goal is to keep upgrading it across future versions—adding sensors and rebuilding the whole setup to improve it step by step.
 
 # Hardware & Components
 
 4× BO Motors — for movement
 1× L298N Motor Driver — for motor control
 1× Arduino Uno — intended for serial signal control (see troubleshooting note below)
+Ready-made 4-wheel chassis — used as the base of the car
 Battery pack & wiring
 
 
-# Onshape link
+# Onshape CAD Model
 
-(https://cad.onshape.com/documents/caa5480f3b9edab5edf7e278/w/b2f3c8ee5b0cd537a0a18b8b/e/31a10eab44965b49dfcc27cd)
+I used a ready-made chassis because I could not use a 3D printer. Later, I made a similar reference model in Onshape by tracing a picture of the chassis.
+
+[View my Onshape model](https://cad.onshape.com/documents/caa5480f3b9edab5edf7e278/w/b2f3c8ee5b0cd537a0a18b8b/e/31a10eab44965b49dfcc27cd)
+
+[Download STEP file](CAR%20CHASIE.step)
 
 
 # Wiring Diagram
@@ -27,8 +32,10 @@ This is the wiring I used for my car.
 ![Wiring Diagram](docs/L298N-forward-wiring.png)
 
 
-# Serial Monitor Controls  ( It is planned to use this in further builds for this build the arduino did not worked  )
-Send these keys in the Arduino Serial Monitor to control the car:
+# Planned Serial Monitor Controls
+
+I planned to use these keys in the Arduino Serial Monitor, but the Arduino did not work in this build.
+
 
  Key  Action 
 
@@ -41,10 +48,9 @@ Send these keys in the Arduino Serial Monitor to control the car:
 # Note for Reviewer
 
 
-I tried really hard to get the Arduino Uno working and debugged it across multiple sessions (you can see in the timelapses), but it didn't worked in time. As a result, I wired the car to run directly with the L298N motor driver and battery.
+I tried really hard to get the Arduino Uno working and debugged it across multiple sessions (you can see in the timelapses), but it didn't worked in time. As a result ,I  wired the car to run directly with the L298N  motor driver  and battery.
 
-
-I did not used a pcb because the circuit is so much simple just 1 l298 and 4 motors  So I made a wiring diagram instead of it .
+I did not use  a PCB  because  the  circuit  was very simple, with just 1 L298N and 4 motors. So, I made a wiring diagram instead.  
 
 <img width="347" height="218" alt="image" src="https://github.com/user-attachments/assets/52427668-8e89-4783-92a1-9dbba2836569" />
 
