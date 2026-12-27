@@ -15,6 +15,10 @@ This is my first-ever DIY car, built from scratch with every connection wired by
 Battery pack & wiring
 
 
+# Onshape link
+
+(https://cad.onshape.com/documents/caa5480f3b9edab5edf7e278/w/b2f3c8ee5b0cd537a0a18b8b/e/31a10eab44965b49dfcc27cd)
+
 
 # Serial Monitor Controls
 
