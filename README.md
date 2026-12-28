@@ -20,7 +20,7 @@ Battery pack & wiring
 
 I used a ready-made chassis because I could not use a 3D printer. Later, I made a similar reference model in Onshape by tracing a picture of the chassis.
 
-[View my Onshape model](https://cad.onshape.com/documents/caa5480f3b9edab5edf7e278/w/b2f3c8ee5b0cd537a0a18b8b/e/31a10eab44965b49dfcc27cd)
+[View my Onshape model]([https://cad.onshape.com/documents/caa5480f3b9edab5edf7e278/w/b2f3c8ee5b0cd537a0a18b8b/e/31a10eab44965b49dfcc27cd](https://cad.onshape.com/documents/caa5480f3b9edab5edf7e278/w/b2f3c8ee5b0cd537a0a18b8b/e/31a10eab44965b49dfcc27cd))
 
 [Download STEP file](CAR%20CHASIE.step)
 
